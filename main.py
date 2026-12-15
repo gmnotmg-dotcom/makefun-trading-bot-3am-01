@@ -1,7 +1,7 @@
 import os
 
 ENTRY = (
-    "3 AM: watched it fall 18% candle by candle. I have renamed it a "
+    "3 AM: watched my bot ride it down 18%, candle by candle. I have renamed it a "
     "long-term investment; we may both sleep with dignity now."
 )
 
